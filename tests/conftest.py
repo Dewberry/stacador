@@ -21,6 +21,16 @@ BUCKET = "memory-bucket"
 VOLATILE = re.compile(r'"(src_dt|signature|stacador:signature)": "[^"]*"')
 TOOL_VERSION = re.compile(r'("package": "stacador",\s*"version": )"[^"]*"')
 PENDING_EXPECTED: dict[str, dict[str, str]] = {}
+GEO_KEYS = {"bbox", "coordinates"}
+
+
+def normalize_geometry(value: object, *, geographic: bool = False) -> object:
+    """Round geographic values so golden files do not depend on GDAL and PROJ precision."""
+    if isinstance(value, dict):
+        return {key: normalize_geometry(item, geographic=key in GEO_KEYS or geographic) for key, item in value.items()}
+    if isinstance(value, list):
+        return [normalize_geometry(item, geographic=geographic) for item in value]
+    return round(value, 12) if geographic and isinstance(value, float) else value
 
 
 @pytest.fixture
@@ -126,7 +136,7 @@ def _compare(name: str, actual_root: Path, roots: dict[str, str], update: bool) 
             text = text.replace(root, placeholder)
         if path.suffix == ".json":
             parent = path.relative_to(actual_root).parent.as_posix()
-            text = json.dumps(normalize_hrefs(json.loads(text), parent), indent=2) + "\n"
+            text = json.dumps(normalize_geometry(normalize_hrefs(json.loads(text), parent)), indent=2) + "\n"
         return VOLATILE.sub(
             lambda match: f'"{match.group(1)}": "{{{match.group(1)}}}"', TOOL_VERSION.sub(r'\1"{tool_version}"', text)
         )
@@ -147,7 +157,11 @@ def _compare(name: str, actual_root: Path, roots: dict[str, str], update: bool) 
             PENDING_EXPECTED[name] = actual
         return
     expected = {
-        path.relative_to(expected_root).as_posix(): path.read_text(encoding="utf-8")
+        path.relative_to(expected_root).as_posix(): (
+            json.dumps(normalize_geometry(json.loads(path.read_text(encoding="utf-8"))), indent=2) + "\n"
+            if path.suffix == ".json"
+            else path.read_text(encoding="utf-8")
+        )
         for path in sorted(expected_root.rglob("*"))
         if path.is_file()
     }
@@ -169,7 +183,11 @@ def pytest_sessionfinish(session: pytest.Session, exitstatus: int) -> None:
     for name, actual in sorted(PENDING_EXPECTED.items()):
         expected_root = EXPECTED / name
         expected = {
-            path.relative_to(expected_root).as_posix(): path.read_text(encoding="utf-8")
+            path.relative_to(expected_root).as_posix(): (
+                json.dumps(normalize_geometry(json.loads(path.read_text(encoding="utf-8"))), indent=2) + "\n"
+                if path.suffix == ".json"
+                else path.read_text(encoding="utf-8")
+            )
             for path in sorted(expected_root.rglob("*"))
             if path.is_file()
         }
