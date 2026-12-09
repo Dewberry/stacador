@@ -1,0 +1,45 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "id": "ground-elevation_stac-config_8ff0aaf09c",
+  "geometry": null,
+  "properties": {
+    "title": "STAC Config",
+    "description": "STAC Config",
+    "source:path": "stac-config",
+    "source:role": "metadata",
+    "source:roles": [
+      "metadata"
+    ],
+    "geometry_simplified": false,
+    "geometry_bboxed": false,
+    "source_roots": [
+      "{project}/in/project-root/surfaces/ground-elevation/v1/"
+    ],
+    "datetime": null
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "ground-elevation_stac-config_8ff0aaf09c-v0.2.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "collection",
+      "href": "collection-v0.2.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "collection_csv": {
+      "href": "../../../../in/project-root/surfaces/ground-elevation/v1/collection.csv",
+      "type": "text/csv",
+      "title": "collection.csv",
+      "description": "STAC configuration rules",
+      "roles": [
+        "metadata"
+      ]
+    }
+  },
+  "collection": "ground-elevation"
+}

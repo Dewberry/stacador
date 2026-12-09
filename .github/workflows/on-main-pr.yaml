@@ -1,0 +1,29 @@
+name: main-pr
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  branch-name:
+    name: Validate branch name
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check branch naming convention
+        env:
+          BRANCH_NAME: ${{ github.head_ref }}
+        shell: bash
+        run: |
+          pattern='^(feat|fix|docs|test|refactor|chore)/[[:alnum:]][[:alnum:]._-]*$'
+          if [[ ! "$BRANCH_NAME" =~ $pattern ]]; then
+            echo "::error title=Invalid branch name::Branch '$BRANCH_NAME' must match <type>/[<ticket>-]<desc>, where <type> is feat, fix, docs, test, refactor, or chore."
+            exit 1
+          fi
+          echo "Branch name '$BRANCH_NAME' follows the documented convention."
+
+  test:
+    needs: branch-name
+    uses: ./.github/workflows/_test.yaml

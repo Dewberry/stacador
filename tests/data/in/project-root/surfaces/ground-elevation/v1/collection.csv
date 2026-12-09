@@ -1,0 +1,4 @@
+path,description,role,ruleset
+tiles/*.asc,Elevation tile {name},data,Item
+tiles/*.asc,Elevation tile {name} ASCII grid,data,ItemAsset
+terrain-mosaic.vrt,Terrain mosaic,metadata,CollectionAsset

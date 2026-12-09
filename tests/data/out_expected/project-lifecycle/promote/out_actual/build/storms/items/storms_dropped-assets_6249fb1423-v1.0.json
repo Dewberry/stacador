@@ -1,0 +1,43 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "id": "storms_dropped-assets_6249fb1423",
+  "geometry": null,
+  "properties": {
+    "title": "Dropped Assets",
+    "description": "Dropped Assets",
+    "source:path": "dropped-assets",
+    "source:role": "metadata",
+    "source:roles": [
+      "metadata"
+    ],
+    "geometry_simplified": false,
+    "geometry_bboxed": false,
+    "dropped-count": 1,
+    "datetime": null
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "storms_dropped-assets_6249fb1423-v1.0.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection-v1.0.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "dropped-assets.csv": {
+      "href": "storms_dropped-assets_6249fb1423-v1.0.dropped-assets.csv",
+      "type": "text/csv",
+      "title": "Dropped assets",
+      "description": "Source files that promotion did not copy, with absolute source paths",
+      "roles": [
+        "metadata"
+      ]
+    }
+  },
+  "collection": "storms"
+}

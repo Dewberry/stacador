@@ -1,0 +1,92 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "id": "storms_calibration-24hr_tc-floyd_19990915t220000z_e71205958d",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -76.83129350004299,
+          38.7450835
+        ],
+        [
+          -76.83129350004299,
+          39.0700705
+        ],
+        [
+          -77.247943500043,
+          39.0700705
+        ],
+        [
+          -77.247943500043,
+          38.7450835
+        ],
+        [
+          -76.83129350004299,
+          38.7450835
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    -77.247943500043,
+    38.7450835,
+    -76.83129350004299,
+    39.0700705
+  ],
+  "properties": {
+    "title": "Storm TC-Floyd_19990915T220000Z",
+    "description": "Storm TC-Floyd_19990915T220000Z",
+    "source:path": "calibration-24hr/TC-Floyd_19990915T220000Z",
+    "source:role": "data",
+    "source:roles": [
+      "data"
+    ],
+    "geometry_simplified": false,
+    "geometry_bboxed": true,
+    "datetime": null
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "storms_calibration-24hr_tc-floyd_19990915t220000z_e71205958d-v1.0.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection-v1.0.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "tc-floyd-24hr-accumulation-inches_asc": {
+      "href": "../../../../in/project-root/storms/calibration-24hr/TC-Floyd_19990915T220000Z/TC-Floyd-24hr-accumulation-inches.asc",
+      "type": "text/plain",
+      "title": "Storm file TC-Floyd-24hr-accumulation-inches",
+      "description": "Storm file TC-Floyd-24hr-accumulation-inches",
+      "roles": [
+        "data"
+      ]
+    },
+    "tc-floyd-24hr-accumulation-inches_prj": {
+      "href": "../../../../in/project-root/storms/calibration-24hr/TC-Floyd_19990915T220000Z/TC-Floyd-24hr-accumulation-inches.prj",
+      "type": "application/octet-stream",
+      "title": "Storm file TC-Floyd-24hr-accumulation-inches",
+      "description": "Storm file TC-Floyd-24hr-accumulation-inches",
+      "roles": [
+        "data"
+      ]
+    },
+    "tc-floyd_19990915t220000z_map_depth_svg": {
+      "href": "../../../../in/project-root/storms/calibration-24hr/TC-Floyd_19990915T220000Z/TC-Floyd_19990915T220000Z_map_depth.svg",
+      "type": "image/svg+xml",
+      "title": "Storm file TC-Floyd_19990915T220000Z_map_depth",
+      "description": "Storm file TC-Floyd_19990915T220000Z_map_depth",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "collection": "storms"
+}

@@ -1,0 +1,45 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "id": "storms_stac-config_8ff0aaf09c",
+  "geometry": null,
+  "properties": {
+    "title": "STAC Config",
+    "description": "STAC Config",
+    "source:path": "stac-config",
+    "source:role": "metadata",
+    "source:roles": [
+      "metadata"
+    ],
+    "geometry_simplified": false,
+    "geometry_bboxed": false,
+    "source_roots": [
+      "{project}/in/project-root/storms/"
+    ],
+    "datetime": null
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "storms_stac-config_8ff0aaf09c-v0.1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "collection",
+      "href": "collection-v0.1.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "collection_csv": {
+      "href": "../../../../in/project-root/storms/collection.csv",
+      "type": "text/csv",
+      "title": "collection.csv",
+      "description": "STAC configuration rules",
+      "roles": [
+        "metadata"
+      ]
+    }
+  },
+  "collection": "storms"
+}

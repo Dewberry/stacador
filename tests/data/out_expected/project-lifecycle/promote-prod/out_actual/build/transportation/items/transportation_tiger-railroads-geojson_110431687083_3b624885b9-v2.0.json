@@ -1,0 +1,92 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "id": "transportation_tiger-railroads-geojson_110431687083_3b624885b9",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -76.99725000015825,
+        38.91825300021937
+      ],
+      [
+        -76.99745199982462,
+        38.917958999753864
+      ],
+      [
+        -76.9976540003893,
+        38.91762800000211
+      ],
+      [
+        -76.99785600005565,
+        38.91726099992726
+      ],
+      [
+        -76.99794800011718,
+        38.916820000295736
+      ],
+      [
+        -76.99797499988135,
+        38.9163610000509
+      ],
+      [
+        -76.99784699983483,
+        38.91556599975226
+      ],
+      [
+        -76.99777300021498,
+        38.91505200008072
+      ],
+      [
+        -76.99774599955249,
+        38.91462899971672
+      ],
+      [
+        -76.99778544870925,
+        38.914421651247416
+      ]
+    ]
+  },
+  "bbox": [
+    -76.99797499988135,
+    38.914421651247416,
+    -76.99725000015825,
+    38.91825300021937
+  ],
+  "properties": {
+    "title": "Railroad 110431687083: Csx Transportation",
+    "description": "Railroad 110431687083: Csx Transportation",
+    "source:path": "tiger-railroads.geojson/110431687083",
+    "source:role": "data",
+    "source:roles": [
+      "data"
+    ],
+    "geometry_simplified": false,
+    "geometry_bboxed": false,
+    "datetime": null
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "transportation_tiger-railroads-geojson_110431687083_3b624885b9-v2.0.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection-v2.0.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "tiger-railroads_geojson": {
+      "href": "../../../../in/project-root/transportation/railroads/tiger-railroads.geojson",
+      "type": "application/geo+json",
+      "title": "tiger-railroads.geojson",
+      "description": "tiger-railroads.geojson",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "collection": "transportation"
+}

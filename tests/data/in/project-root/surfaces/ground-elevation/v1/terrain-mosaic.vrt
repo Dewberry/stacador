@@ -1,0 +1,42 @@
+<VRTDataset rasterXSize="108" rasterYSize="108">
+  <SRS dataAxisToSRSAxisMapping="1,2">PROJCS["NAD83 / Conus Albers",GEOGCS["NAD83",DATUM["North_American_Datum_1983",SPHEROID["GRS 1980",6378137,298.257222101]],PRIMEM["Greenwich",0],UNIT["degree",0.0174532925199433,AUTHORITY["EPSG","9122"]],AUTHORITY["EPSG","4269"]],PROJECTION["Albers_Conic_Equal_Area"],PARAMETER["latitude_of_center",23],PARAMETER["longitude_of_center",-96],PARAMETER["standard_parallel_1",29.5],PARAMETER["standard_parallel_2",45.5],PARAMETER["false_easting",0],PARAMETER["false_northing",0],UNIT["metre",1],AXIS["Easting",EAST],AXIS["Northing",NORTH],AUTHORITY["EPSG","5070"]]</SRS>
+  <GeoTransform>  1.6193160000000000e+06,  3.2000000000000000e+01,  0.0000000000000000e+00,  1.9310320000000000e+06,  0.0000000000000000e+00, -3.2000000000000000e+01</GeoTransform>
+  <VRTRasterBand dataType="Float32" band="1">
+    <Metadata>
+      <MDI key="STATISTICS_MINIMUM">22.977193832397</MDI>
+      <MDI key="STATISTICS_MAXIMUM">99.265403747559</MDI>
+      <MDI key="STATISTICS_MEAN">50.744696801833</MDI>
+      <MDI key="STATISTICS_STDDEV">15.022031769264</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">40.15</MDI>
+    </Metadata>
+    <NoDataValue>-9999</NoDataValue>
+    <SimpleSource>
+      <SourceFilename relativeToVRT="1">tiles/terrain-tile_x00-y00.asc</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="54" RasterYSize="54" DataType="Float64" BlockXSize="54" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="54" ySize="54" />
+      <DstRect xOff="0" yOff="54" xSize="54" ySize="54" />
+    </SimpleSource>
+    <SimpleSource>
+      <SourceFilename relativeToVRT="1">tiles/terrain-tile_x00-y01.asc</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="54" RasterYSize="54" DataType="Float64" BlockXSize="54" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="54" ySize="54" />
+      <DstRect xOff="0" yOff="0" xSize="54" ySize="54" />
+    </SimpleSource>
+    <SimpleSource>
+      <SourceFilename relativeToVRT="1">tiles/terrain-tile_x01-y00.asc</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="54" RasterYSize="54" DataType="Float64" BlockXSize="54" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="54" ySize="54" />
+      <DstRect xOff="54" yOff="54" xSize="54" ySize="54" />
+    </SimpleSource>
+    <SimpleSource>
+      <SourceFilename relativeToVRT="1">tiles/terrain-tile_x01-y01.asc</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="54" RasterYSize="54" DataType="Float64" BlockXSize="54" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="54" ySize="54" />
+      <DstRect xOff="54" yOff="0" xSize="54" ySize="54" />
+    </SimpleSource>
+  </VRTRasterBand>
+</VRTDataset>

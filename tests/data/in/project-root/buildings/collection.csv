@@ -1,0 +1,5 @@
+path,description,role,ruleset
+v1/buildings-emergency.geojson,Emergency structure {BUILD_ID}: {PRIM_OCC},data,ItemsFromRecords
+v1/buildings-emergency-points.csv,Emergency structure points,data,Item
+v1/buildings-emergency-points.csv,Emergency structure points CSV,data,ItemAsset
+v1/structure-inventory-methodology.pdf,Structure inventory methodology,metadata,CollectionLink

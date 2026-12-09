@@ -1,0 +1,22 @@
+{
+  "note": "Build completed",
+  "command": {
+    "tool": "build",
+    "args": {
+      "format": "json",
+      "collection": null,
+      "dry_run": false,
+      "overwrite_current_no_increment": false
+    }
+  },
+  "tool": {
+    "name": "cdor",
+    "package": "stacador",
+    "version": "{tool_version}"
+  },
+  "summary": {
+    "collections written": [
+      "locations"
+    ]
+  }
+}

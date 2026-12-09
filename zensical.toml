@@ -1,0 +1,41 @@
+[project]
+site_name = "stacador"
+repo_url = "https://github.com/Dewberry/stacador"
+docs_dir = "docs"
+site_dir = "site"
+extra_css = ["stylesheets/extra.css"]
+
+nav = [
+  { "Home" = "index.md" },
+  { "Diagrams" = "diagrams/diagrams.md" },
+  { "Quickstart" = "quickstart.md" },
+  { "CLI" = "cli.md" },
+  { "Configuration" = "configuration.md" },
+  { "FAQ" = "faq.md" },
+  { "Contributing" = "CONTRIBUTING.md" },
+  { "API Examples" = "api-example.md" },
+]
+
+[project.theme]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Color scheme: switch to light"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Color scheme: switch to dark"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Color scheme: switch to system"
+
+[project.plugins.api-autonav]
+modules = ["src/stacador"]
+
+[project.plugins.gh-admonitions]

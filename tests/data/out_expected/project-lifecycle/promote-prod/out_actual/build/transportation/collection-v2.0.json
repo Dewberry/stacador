@@ -1,0 +1,108 @@
+{
+  "type": "Collection",
+  "id": "transportation",
+  "stac_version": "1.1.0",
+  "description": "Transportation: Census TIGER road network (primary and secondary) and railway lines",
+  "links": [
+    {
+      "rel": "self",
+      "href": "collection-v2.0.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "promoted-from",
+      "href": "../../../../build/transportation/collection-v0.1.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "promoted-from",
+      "href": "../../../../promote/out_actual/build/transportation/collection-v1.0.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "items/transportation_tiger-roads-sec-geojson_1104748124962_709b9021d0-v2.0.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "items/transportation_tiger-roads-sec-geojson_1104748125062_422dd50508-v2.0.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "items/transportation_tiger-roads-sec-geojson_1104748137149_71e6ba6378-v2.0.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "items/transportation_tiger-roads-sec-geojson_1105281254057_54cfb10d00-v2.0.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "items/transportation_tiger-railroads-geojson_11010887851592_0bfde7b48d-v2.0.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "items/transportation_tiger-railroads-geojson_1103023860989_273b1aabac-v2.0.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "items/transportation_tiger-railroads-geojson_110431687082_fa7aef6bab-v2.0.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "items/transportation_tiger-railroads-geojson_110431687083_3b624885b9-v2.0.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "items/transportation_tiger-railroads-geojson_110431687084_ed1177d071-v2.0.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "items/transportation_tiger-railroads-geojson_1108475717352_a379e5e04a-v2.0.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "items/transportation_dropped-assets_6249fb1423-v2.0.json",
+      "type": "application/geo+json"
+    }
+  ],
+  "version": "2.0",
+  "stacador:signature": "{stacador:signature}",
+  "promotion:run_id": "20260101T000010Z.000",
+  "promotion:source_roots": [
+    "in/project-root/transportation/roads/",
+    "in/project-root/transportation/railroads/"
+  ],
+  "title": "Transportation: Census TIGER road network (primary and secondary) and railway lines",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -77.00525637480324,
+          38.91397005326519,
+          -76.98660673340427,
+          38.93381504711774
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "proprietary",
+  "assets": {}
+}

@@ -1,0 +1,60 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "id": "buildings_v1_buildings-emergency-points-csv_6280e53c54",
+  "geometry": {
+    "type": "MultiPoint",
+    "coordinates": [
+      [
+        -76.999173,
+        38.919955
+      ],
+      [
+        -76.986778,
+        38.924843
+      ]
+    ]
+  },
+  "bbox": [
+    -76.999173,
+    38.919955,
+    -76.986778,
+    38.924843
+  ],
+  "properties": {
+    "title": "Emergency structure points",
+    "description": "Emergency structure points",
+    "source:path": "v1/buildings-emergency-points.csv",
+    "source:role": "data",
+    "source:roles": [
+      "data"
+    ],
+    "geometry_simplified": false,
+    "geometry_bboxed": false,
+    "datetime": null
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "buildings_v1_buildings-emergency-points-csv_6280e53c54-v1.0.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection-v1.0.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "buildings-emergency-points_csv": {
+      "href": "../../../../in/project-root/buildings/v1/buildings-emergency-points.csv",
+      "type": "text/csv",
+      "title": "Emergency structure points CSV",
+      "description": "Emergency structure points CSV",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "collection": "buildings"
+}

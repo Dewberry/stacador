@@ -1,0 +1,68 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "id": "transportation_tiger-railroads-geojson_1103023860989_273b1aabac",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -76.99449599995742,
+        38.93237299995047
+      ],
+      [
+        -76.99459499969163,
+        38.93281300008401
+      ],
+      [
+        -76.99472000026341,
+        38.93333999976249
+      ],
+      [
+        -76.99480629369067,
+        38.93363944496866
+      ]
+    ]
+  },
+  "bbox": [
+    -76.99480629369067,
+    38.93237299995047,
+    -76.99449599995742,
+    38.93363944496866
+  ],
+  "properties": {
+    "title": "Railroad 1103023860989: Csx Transportation",
+    "description": "Railroad 1103023860989: Csx Transportation",
+    "source:path": "tiger-railroads.geojson/1103023860989",
+    "source:role": "data",
+    "source:roles": [
+      "data"
+    ],
+    "geometry_simplified": false,
+    "geometry_bboxed": false,
+    "datetime": null
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "transportation_tiger-railroads-geojson_1103023860989_273b1aabac-v1.0.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection-v1.0.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "tiger-railroads_geojson": {
+      "href": "../../../../in/project-root/transportation/railroads/tiger-railroads.geojson",
+      "type": "application/geo+json",
+      "title": "tiger-railroads.geojson",
+      "description": "tiger-railroads.geojson",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "collection": "transportation"
+}

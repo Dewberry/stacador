@@ -1,0 +1,21 @@
+{
+  "note": "Clear completed",
+  "command": {
+    "tool": "clear",
+    "args": {
+      "all": false,
+      "collection": "locations/",
+      "dry_run": false
+    }
+  },
+  "tool": {
+    "name": "cdor",
+    "package": "stacador",
+    "version": "{tool_version}"
+  },
+  "summary": {
+    "collections cleared": [
+      "locations"
+    ]
+  }
+}

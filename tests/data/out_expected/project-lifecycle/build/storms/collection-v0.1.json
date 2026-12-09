@@ -1,0 +1,58 @@
+{
+  "type": "Collection",
+  "id": "storms",
+  "stac_version": "1.1.0",
+  "description": "Storms: historical events for calibration",
+  "links": [
+    {
+      "rel": "self",
+      "href": "collection-v0.1.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "items/storms_stac-config_8ff0aaf09c-v0.1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "items/storms_warnings_227690d7c3-v0.1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "items/storms_calibration-24hr_tc-floyd_19990915t220000z_e71205958d-v0.1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "items/storms_calibration-24hr_tc-sandy_20121029t110000z_fed5ad8a17-v0.1.json",
+      "type": "application/geo+json"
+    }
+  ],
+  "version": "0.1",
+  "stacador:signature": "{stacador:signature}",
+  "title": "Storms: historical events for calibration",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -77.247943500043,
+          38.7450835,
+          -76.83129350004299,
+          39.0700705
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "proprietary",
+  "assets": {}
+}

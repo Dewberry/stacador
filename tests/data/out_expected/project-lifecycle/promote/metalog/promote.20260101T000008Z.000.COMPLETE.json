@@ -1,0 +1,500 @@
+{
+  "note": "Promotion completed",
+  "tmp_dir": "{project}/out_actual/promote/tmp/promote.20260101T000008Z.000",
+  "tool": {
+    "name": "cdor",
+    "package": "stacador",
+    "version": "{tool_version}"
+  },
+  "command": {
+    "tool": "promote",
+    "args": {
+      "tier": "test",
+      "collection": null,
+      "dry_run": false,
+      "allow_data_overwrite": false
+    }
+  },
+  "catalog_config": {
+    "catalog_file": "{project}/in/project-root/catalog.yaml",
+    "out_catalog_root": "{project}/out_actual/build",
+    "out_catalog_root_file": "catalog.json",
+    "out_catalog_semver_pattern": "0.x",
+    "collection_solo_roots": [
+      "{project}/in/project-root/buildings",
+      "{project}/in/project-root/locations",
+      "{project}/in/project-root/storms",
+      "{project}/in/project-root/surfaces"
+    ],
+    "collection_groups": [
+      {
+        "name": "transportation",
+        "roots": [
+          "{project}/in/project-root/transportation/roads",
+          "{project}/in/project-root/transportation/railroads"
+        ]
+      }
+    ],
+    "promotion": [
+      {
+        "title": "test",
+        "out_root": "{project}/out_actual/promote",
+        "semver_pattern": "1.x"
+      },
+      {
+        "title": "prod",
+        "out_root": "{project}/out_actual/promote-prod",
+        "semver_pattern": "2.x"
+      }
+    ]
+  },
+  "version": "1.1",
+  "summary": {
+    "version": "1.1",
+    "collections promoted": 3,
+    "collections kept from earlier runs": 4,
+    "file outcomes": {
+      "unchanged": 6,
+      "dropped": 8
+    },
+    "bytes copied": 0,
+    "missing source files": 0,
+    "tier": "test",
+    "source catalog": "{project}/out_actual/build/catalog-v0.5.json",
+    "published catalog": "{project}/out_actual/promote/out_actual/build/catalog-v1.1.json",
+    "metadata files written": 16
+  },
+  "plan": {
+    "file": "{project}/out_actual/promote/metalog/promote.20260101T000008Z.000.PLAN.json",
+    "files": [
+      {
+        "collection": "ground-elevation",
+        "outcome": "unchanged",
+        "src_path": "{project}/in/project-root/surfaces/ground-elevation/v1/terrain-mosaic.vrt",
+        "tgt_path": "{project}/out_actual/promote/in/project-root/surfaces/ground-elevation/v1/terrain-mosaic.vrt",
+        "src_md5sum": "v9MhvgEd5qjmw6e6xHdKHQ",
+        "tgt_md5sum": "v9MhvgEd5qjmw6e6xHdKHQ",
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 2816
+      },
+      {
+        "collection": "ground-elevation",
+        "outcome": "unchanged",
+        "src_path": "{project}/in/project-root/surfaces/ground-elevation/v1/tiles/terrain-tile_x00-y00.asc",
+        "tgt_path": "{project}/out_actual/promote/in/project-root/surfaces/ground-elevation/v1/tiles/terrain-tile_x00-y00.asc",
+        "src_md5sum": "rMptmGTc7YYu0maTklzAoA",
+        "tgt_md5sum": "rMptmGTc7YYu0maTklzAoA",
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 30458
+      },
+      {
+        "collection": "ground-elevation",
+        "outcome": "unchanged",
+        "src_path": "{project}/in/project-root/surfaces/ground-elevation/v1/tiles/terrain-tile_x00-y01.asc",
+        "tgt_path": "{project}/out_actual/promote/in/project-root/surfaces/ground-elevation/v1/tiles/terrain-tile_x00-y01.asc",
+        "src_md5sum": "fTs7uVeEkXJ/DZ6Rnydg3w",
+        "tgt_md5sum": "fTs7uVeEkXJ/DZ6Rnydg3w",
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 36263
+      },
+      {
+        "collection": "ground-elevation",
+        "outcome": "unchanged",
+        "src_path": "{project}/in/project-root/surfaces/ground-elevation/v1/tiles/terrain-tile_x01-y00.asc",
+        "tgt_path": "{project}/out_actual/promote/in/project-root/surfaces/ground-elevation/v1/tiles/terrain-tile_x01-y00.asc",
+        "src_md5sum": "zfNitTo4Yhyj+6V0cXQ0pQ",
+        "tgt_md5sum": "zfNitTo4Yhyj+6V0cXQ0pQ",
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 41098
+      },
+      {
+        "collection": "ground-elevation",
+        "outcome": "unchanged",
+        "src_path": "{project}/in/project-root/surfaces/ground-elevation/v1/tiles/terrain-tile_x01-y01.asc",
+        "tgt_path": "{project}/out_actual/promote/in/project-root/surfaces/ground-elevation/v1/tiles/terrain-tile_x01-y01.asc",
+        "src_md5sum": "/kJWSL2/OkX2QUWM8q3zHg",
+        "tgt_md5sum": "/kJWSL2/OkX2QUWM8q3zHg",
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 32827
+      },
+      {
+        "collection": "ground-elevation",
+        "outcome": "dropped",
+        "src_path": "{project}/in/project-root/surfaces/ground-elevation/v1/README.txt",
+        "tgt_path": null,
+        "src_md5sum": null,
+        "tgt_md5sum": null,
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 201
+      },
+      {
+        "collection": "ground-elevation",
+        "outcome": "dropped",
+        "src_path": "{project}/in/project-root/surfaces/ground-elevation/v1/lifecycle-notes.txt",
+        "tgt_path": null,
+        "src_md5sum": null,
+        "tgt_md5sum": null,
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 24
+      },
+      {
+        "collection": "ground-elevation",
+        "outcome": "dropped",
+        "src_path": "{project}/in/project-root/surfaces/ground-elevation/v1/tiles/terrain-tile_x00-y00.prj",
+        "tgt_path": null,
+        "src_md5sum": null,
+        "tgt_md5sum": null,
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 459
+      },
+      {
+        "collection": "ground-elevation",
+        "outcome": "dropped",
+        "src_path": "{project}/in/project-root/surfaces/ground-elevation/v1/tiles/terrain-tile_x00-y01.prj",
+        "tgt_path": null,
+        "src_md5sum": null,
+        "tgt_md5sum": null,
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 459
+      },
+      {
+        "collection": "ground-elevation",
+        "outcome": "dropped",
+        "src_path": "{project}/in/project-root/surfaces/ground-elevation/v1/tiles/terrain-tile_x01-y00.prj",
+        "tgt_path": null,
+        "src_md5sum": null,
+        "tgt_md5sum": null,
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 459
+      },
+      {
+        "collection": "ground-elevation",
+        "outcome": "dropped",
+        "src_path": "{project}/in/project-root/surfaces/ground-elevation/v1/tiles/terrain-tile_x01-y01.prj",
+        "tgt_path": null,
+        "src_md5sum": null,
+        "tgt_md5sum": null,
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 459
+      },
+      {
+        "collection": "land-cover",
+        "outcome": "unchanged",
+        "src_path": "{project}/in/project-root/surfaces/land-cover/v1/nlcd.asc",
+        "tgt_path": "{project}/out_actual/promote/in/project-root/surfaces/land-cover/v1/nlcd.asc",
+        "src_md5sum": "IW9tO92CDdouR1qKfanMoA",
+        "tgt_md5sum": "IW9tO92CDdouR1qKfanMoA",
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 28157
+      },
+      {
+        "collection": "land-cover",
+        "outcome": "dropped",
+        "src_path": "{project}/in/project-root/surfaces/land-cover/v1/README.txt",
+        "tgt_path": null,
+        "src_md5sum": null,
+        "tgt_md5sum": null,
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 119
+      },
+      {
+        "collection": "land-cover",
+        "outcome": "dropped",
+        "src_path": "{project}/in/project-root/surfaces/land-cover/v1/nlcd.prj",
+        "tgt_path": null,
+        "src_md5sum": null,
+        "tgt_md5sum": null,
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 459
+      }
+    ],
+    "carried_files": [
+      {
+        "collection": "buildings",
+        "outcome": "copy",
+        "src_path": "{project}/in/project-root/buildings/v1/buildings-emergency-points.csv",
+        "tgt_path": "{project}/out_actual/promote/in/project-root/buildings/v1/buildings-emergency-points.csv",
+        "src_md5sum": "HXgnz2FcKwek4bnKqtHAVQ",
+        "tgt_md5sum": "HXgnz2FcKwek4bnKqtHAVQ",
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 135
+      },
+      {
+        "collection": "buildings",
+        "outcome": "copy",
+        "src_path": "{project}/in/project-root/buildings/v1/buildings-emergency.geojson",
+        "tgt_path": "{project}/out_actual/promote/in/project-root/buildings/v1/buildings-emergency.geojson",
+        "src_md5sum": "ng5wFWm+tab8A/aVLi44gw",
+        "tgt_md5sum": "ng5wFWm+tab8A/aVLi44gw",
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 3175
+      },
+      {
+        "collection": "buildings",
+        "outcome": "dropped",
+        "src_path": "{project}/in/project-root/buildings/v1/README.txt",
+        "tgt_path": null,
+        "src_md5sum": null,
+        "tgt_md5sum": null,
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 413
+      },
+      {
+        "collection": "buildings",
+        "outcome": "missing-source",
+        "src_path": "{project}/in/project-root/buildings/v1/structure-inventory-methodology.pdf",
+        "tgt_path": null,
+        "src_md5sum": null,
+        "tgt_md5sum": null,
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 0
+      },
+      {
+        "collection": "locations",
+        "outcome": "copy",
+        "src_path": "{project}/in/project-root/locations/v1/blocks-high-pop-density.geojson",
+        "tgt_path": "{project}/out_actual/promote/in/project-root/locations/v1/blocks-high-pop-density.geojson",
+        "src_md5sum": "O3ehUevAdOm0hdXFg2WmVg",
+        "tgt_md5sum": "O3ehUevAdOm0hdXFg2WmVg",
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 183107
+      },
+      {
+        "collection": "locations",
+        "outcome": "copy",
+        "src_path": "{project}/in/project-root/locations/v1/project-area.geojson",
+        "tgt_path": "{project}/out_actual/promote/in/project-root/locations/v1/project-area.geojson",
+        "src_md5sum": "PqaGzwog09EV0AjtBIoFsw",
+        "tgt_md5sum": "PqaGzwog09EV0AjtBIoFsw",
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 36400
+      },
+      {
+        "collection": "locations",
+        "outcome": "dropped",
+        "src_path": "{project}/in/project-root/locations/v1/README.txt",
+        "tgt_path": null,
+        "src_md5sum": null,
+        "tgt_md5sum": null,
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 434
+      },
+      {
+        "collection": "locations",
+        "outcome": "dropped",
+        "src_path": "{project}/in/project-root/locations/v1/lifecycle-notes.txt",
+        "tgt_path": null,
+        "src_md5sum": null,
+        "tgt_md5sum": null,
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 23
+      },
+      {
+        "collection": "locations",
+        "outcome": "dropped",
+        "src_path": "{project}/in/project-root/locations/v1/rebuilt-notes.txt",
+        "tgt_path": null,
+        "src_md5sum": null,
+        "tgt_md5sum": null,
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 20
+      },
+      {
+        "collection": "storms",
+        "outcome": "copy",
+        "src_path": "{project}/in/project-root/storms/calibration-24hr/TC-Floyd_19990915T220000Z/TC-Floyd-24hr-accumulation-inches.asc",
+        "tgt_path": "{project}/out_actual/promote/in/project-root/storms/calibration-24hr/TC-Floyd_19990915T220000Z/TC-Floyd-24hr-accumulation-inches.asc",
+        "src_md5sum": "zpD7HuE1ZVUHbBO355nLgQ",
+        "tgt_md5sum": "zpD7HuE1ZVUHbBO355nLgQ",
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 42447
+      },
+      {
+        "collection": "storms",
+        "outcome": "copy",
+        "src_path": "{project}/in/project-root/storms/calibration-24hr/TC-Floyd_19990915T220000Z/TC-Floyd-24hr-accumulation-inches.prj",
+        "tgt_path": "{project}/out_actual/promote/in/project-root/storms/calibration-24hr/TC-Floyd_19990915T220000Z/TC-Floyd-24hr-accumulation-inches.prj",
+        "src_md5sum": "x0K+49Tt/ClIoq0I3heQpQ",
+        "tgt_md5sum": "x0K+49Tt/ClIoq0I3heQpQ",
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 145
+      },
+      {
+        "collection": "storms",
+        "outcome": "copy",
+        "src_path": "{project}/in/project-root/storms/calibration-24hr/TC-Floyd_19990915T220000Z/TC-Floyd_19990915T220000Z_map_depth.svg",
+        "tgt_path": "{project}/out_actual/promote/in/project-root/storms/calibration-24hr/TC-Floyd_19990915T220000Z/TC-Floyd_19990915T220000Z_map_depth.svg",
+        "src_md5sum": "eF6suNwVEPsX41SaQ5P4kw",
+        "tgt_md5sum": "eF6suNwVEPsX41SaQ5P4kw",
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 39577
+      },
+      {
+        "collection": "storms",
+        "outcome": "copy",
+        "src_path": "{project}/in/project-root/storms/calibration-24hr/TC-Sandy_20121029T110000Z/TC-Sandy-24hr-accumulation-inches.asc",
+        "tgt_path": "{project}/out_actual/promote/in/project-root/storms/calibration-24hr/TC-Sandy_20121029T110000Z/TC-Sandy-24hr-accumulation-inches.asc",
+        "src_md5sum": "pjLImJ//b0F6QXuJNGLEyA",
+        "tgt_md5sum": "pjLImJ//b0F6QXuJNGLEyA",
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 42437
+      },
+      {
+        "collection": "storms",
+        "outcome": "copy",
+        "src_path": "{project}/in/project-root/storms/calibration-24hr/TC-Sandy_20121029T110000Z/TC-Sandy-24hr-accumulation-inches.prj",
+        "tgt_path": "{project}/out_actual/promote/in/project-root/storms/calibration-24hr/TC-Sandy_20121029T110000Z/TC-Sandy-24hr-accumulation-inches.prj",
+        "src_md5sum": "x0K+49Tt/ClIoq0I3heQpQ",
+        "tgt_md5sum": "x0K+49Tt/ClIoq0I3heQpQ",
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 145
+      },
+      {
+        "collection": "storms",
+        "outcome": "copy",
+        "src_path": "{project}/in/project-root/storms/calibration-24hr/TC-Sandy_20121029T110000Z/TC-Sandy_20121029T110000Z_map_depth.svg",
+        "tgt_path": "{project}/out_actual/promote/in/project-root/storms/calibration-24hr/TC-Sandy_20121029T110000Z/TC-Sandy_20121029T110000Z_map_depth.svg",
+        "src_md5sum": "62JiR629RXEgPVgBCNxehA",
+        "tgt_md5sum": "62JiR629RXEgPVgBCNxehA",
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 39256
+      },
+      {
+        "collection": "storms",
+        "outcome": "dropped",
+        "src_path": "{project}/in/project-root/storms/README.txt",
+        "tgt_path": null,
+        "src_md5sum": null,
+        "tgt_md5sum": null,
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 204
+      },
+      {
+        "collection": "transportation",
+        "outcome": "copy",
+        "src_path": "{project}/in/project-root/transportation/railroads/tiger-railroads.geojson",
+        "tgt_path": "{project}/out_actual/promote/in/project-root/transportation/railroads/tiger-railroads.geojson",
+        "src_md5sum": "bjoRJRy5fK7VrwUSt0hE6Q",
+        "tgt_md5sum": "bjoRJRy5fK7VrwUSt0hE6Q",
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 9149
+      },
+      {
+        "collection": "transportation",
+        "outcome": "copy",
+        "src_path": "{project}/in/project-root/transportation/roads/tiger-roads-sec.geojson",
+        "tgt_path": "{project}/out_actual/promote/in/project-root/transportation/roads/tiger-roads-sec.geojson",
+        "src_md5sum": "eH7FhLz9BakLgaIQloHzhA",
+        "tgt_md5sum": "eH7FhLz9BakLgaIQloHzhA",
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 8760
+      },
+      {
+        "collection": "transportation",
+        "outcome": "dropped",
+        "src_path": "{project}/in/project-root/transportation/roads/tiger-roads-prim.geojson",
+        "tgt_path": null,
+        "src_md5sum": null,
+        "tgt_md5sum": null,
+        "src_etag": null,
+        "tgt_etag": null,
+        "src_dt": "{src_dt}",
+        "size": 52
+      }
+    ]
+  },
+  "state": {
+    "transportation": {
+      "signature": "{signature}",
+      "target": "out_actual/build/transportation/collection-v1.0.json"
+    },
+    "land-cover": {
+      "signature": "{signature}",
+      "target": "out_actual/build/land-cover/collection-v1.1.json"
+    },
+    "ground-elevation": {
+      "signature": "{signature}",
+      "target": "out_actual/build/ground-elevation/collection-v1.1.json"
+    },
+    "surfaces": {
+      "signature": "{signature}",
+      "target": "out_actual/build/surfaces/collection-v1.1.json"
+    },
+    "storms": {
+      "signature": "{signature}",
+      "target": "out_actual/build/storms/collection-v1.0.json"
+    },
+    "locations": {
+      "signature": "{signature}",
+      "target": "out_actual/build/locations/collection-v1.0.json"
+    },
+    "buildings": {
+      "signature": "{signature}",
+      "target": "out_actual/build/buildings/collection-v1.0.json"
+    }
+  }
+}

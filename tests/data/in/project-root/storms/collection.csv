@@ -1,0 +1,3 @@
+path,description,role,ruleset
+calibration-24hr/TC-*/,Storm {name},data,Item
+calibration-24hr/TC-*/**,Storm file {name},data,ItemAsset

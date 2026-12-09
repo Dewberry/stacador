@@ -1,0 +1,5 @@
+path,description,role,ruleset
+v1/project-area.geojson,Project area,reference,Item
+v1/project-area.geojson,Project area GeoJSON,reference,ItemAsset
+v1/blocks-high-pop-density.geojson,High population density census blocks,data,Item
+v1/blocks-high-pop-density.geojson,High population density census blocks GeoJSON,data,ItemAsset

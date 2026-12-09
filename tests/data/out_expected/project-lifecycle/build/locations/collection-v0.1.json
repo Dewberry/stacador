@@ -1,0 +1,38 @@
+{
+  "type": "Collection",
+  "id": "locations",
+  "stac_version": "1.1.0",
+  "description": "Locations: Project area and areas of high population density",
+  "links": [
+    {
+      "rel": "self",
+      "href": "collection-v0.1.json",
+      "type": "application/json"
+    }
+  ],
+  "version": "0.1",
+  "Note": "This collection has been initialized and cleared (is empty)",
+  "title": "Locations: Project area and areas of high population density",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180.0,
+          -90.0,
+          180.0,
+          90.0
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "proprietary",
+  "assets": {}
+}

@@ -1,0 +1,74 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "id": "land-cover_nlcd-asc_a2458aaf52",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -76.97605360733033,
+          38.908686711066046
+        ],
+        [
+          -76.97605360733033,
+          38.945030408417786
+        ],
+        [
+          -77.02348191552898,
+          38.945030408417786
+        ],
+        [
+          -77.02348191552898,
+          38.908686711066046
+        ],
+        [
+          -76.97605360733033,
+          38.908686711066046
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    -77.02348191552898,
+    38.908686711066046,
+    -76.97605360733033,
+    38.945030408417786
+  ],
+  "properties": {
+    "title": "Land cover raster",
+    "description": "Land cover raster",
+    "source:path": "nlcd.asc",
+    "source:role": "data",
+    "source:roles": [
+      "data"
+    ],
+    "geometry_simplified": false,
+    "geometry_bboxed": true,
+    "datetime": null
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "land-cover_nlcd-asc_a2458aaf52-v0.2.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "collection",
+      "href": "collection-v0.2.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "nlcd_asc": {
+      "href": "../../../../in/project-root/surfaces/land-cover/v1/nlcd.asc",
+      "type": "text/plain",
+      "title": "Land cover ASCII grid",
+      "description": "Land cover ASCII grid",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "collection": "land-cover"
+}

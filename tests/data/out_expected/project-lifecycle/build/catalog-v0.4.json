@@ -1,0 +1,57 @@
+{
+  "type": "Catalog",
+  "id": "catalog",
+  "stac_version": "1.1.0",
+  "description": "STAC catalog",
+  "links": [
+    {
+      "rel": "self",
+      "href": "catalog-v0.4.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "buildings/collection-v0.1.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "locations/collection-v0.2.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "storms/collection-v0.1.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "surfaces/collection-v0.1.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "ground-elevation/collection-v0.1.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "land-cover/collection-v0.1.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "transportation/collection-v0.1.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "predecessor-version",
+      "href": "catalog-v0.3.json",
+      "type": "application/json"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
+  ],
+  "title": "Flood Simulation Input Data"
+}

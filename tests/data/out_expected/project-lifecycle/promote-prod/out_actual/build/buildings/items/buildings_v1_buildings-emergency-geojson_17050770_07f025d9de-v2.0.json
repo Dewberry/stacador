@@ -1,0 +1,106 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "id": "buildings_v1_buildings-emergency-geojson_17050770_07f025d9de",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -76.9869574189415,
+          38.9247796710269
+        ],
+        [
+          -76.986962335421,
+          38.9248751399346
+        ],
+        [
+          -76.9868706722278,
+          38.9248780199478
+        ],
+        [
+          -76.9868746050521,
+          38.924954395817
+        ],
+        [
+          -76.9866790579844,
+          38.9249605388133
+        ],
+        [
+          -76.9866758617786,
+          38.9248984840428
+        ],
+        [
+          -76.9866086444392,
+          38.9249005967042
+        ],
+        [
+          -76.9866032356828,
+          38.9247955806568
+        ],
+        [
+          -76.986701010115,
+          38.9247925091516
+        ],
+        [
+          -76.9866973216324,
+          38.9247209070501
+        ],
+        [
+          -76.9868439832807,
+          38.924716298739
+        ],
+        [
+          -76.9868474238282,
+          38.9247831269077
+        ],
+        [
+          -76.9869574189415,
+          38.9247796710269
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    -76.986962335421,
+    38.924716298739,
+    -76.9866032356828,
+    38.9249605388133
+  ],
+  "properties": {
+    "title": "Emergency structure 17050770: Emergency Response",
+    "description": "Emergency structure 17050770: Emergency Response",
+    "source:path": "v1/buildings-emergency.geojson/17050770",
+    "source:role": "data",
+    "source:roles": [
+      "data"
+    ],
+    "geometry_simplified": false,
+    "geometry_bboxed": false,
+    "datetime": null
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "buildings_v1_buildings-emergency-geojson_17050770_07f025d9de-v2.0.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection-v2.0.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "buildings-emergency_geojson": {
+      "href": "../../../../in/project-root/buildings/v1/buildings-emergency.geojson",
+      "type": "application/geo+json",
+      "title": "buildings-emergency.geojson",
+      "description": "buildings-emergency.geojson",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "collection": "buildings"
+}

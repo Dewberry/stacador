@@ -1,0 +1,6 @@
+recursive-include tests *
+recursive-include examples *
+include docs/configuration.md
+prune tests/tmp
+prune tests/data/out_actual
+global-exclude __pycache__ *.py[cod]

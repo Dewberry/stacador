@@ -1,0 +1,77 @@
+# Input, output, validation, and promotion settings for one catalog.
+# Relative paths start at this file's folder. In an S3 config, a leading `/` starts at the bucket root.
+
+# `out_catalog_root` location choices: [local path, s3://bucket/prefix].
+out_catalog_root: ../../out_actual/build
+# `out_catalog_root_file` must be a relative non-versioned .json path inside out_catalog_root.
+out_catalog_root_file: catalog.json
+# `out_catalog_semver_pattern` choices: [<integer>.x]. build starts at 0.1 for 0.x and 1.0 for 1.x.
+out_catalog_semver_pattern: 0.x
+# `out_stac_version` choices: [1.1.0].
+out_stac_version: 1.1.0
+
+# Generate FFRD metadata for this FFRD-oriented test project.
+ffrd: true
+
+# Catalog metadata requires either out_catalog_descriptors or skeleton, not both.
+out_catalog_descriptors:
+  id: catalog
+  title: Flood Simulation Input Data
+  description: STAC catalog
+
+# `stac_valid` choices: [true, false] for every setting. Omit the section to use these defaults.
+# strict_schemas validates bundled STAC JSON schemas. strict_hrefs rejects missing asset/link targets.
+# valid_failfast stops on the first fatal problem. valid_warntoitem writes ingested warnings to a Warnings Item.
+# fail_on_unreadable_gis and fail_on_untracked_asset turn those warnings into build failures.
+stac_valid:
+  strict_schemas: false
+  strict_hrefs: false
+  valid_failfast: false
+  valid_warntoitem: true
+  fail_on_unreadable_gis: false
+  fail_on_untracked_asset: false
+
+# `lock_root` is optional. It overrides the shared lock folder default of <out_catalog_root>/metalog/.
+# lock_root: ../../out_actual/locks
+
+# Ordered promotion tiers. Each tier reads the source before it. `mode` choices: [copy].
+promotion:
+  - title: test
+    out_root: ../../out_actual/promote
+    semver_pattern: 1.x
+    mode: copy
+  - title: prod
+    out_root: ../../out_actual/promote-prod
+    semver_pattern: 2.x
+    mode: copy
+
+# `skeleton` choices: [local, s3, github]. Configure exactly one source and remove out_catalog_descriptors above.
+# skeleton:
+#   local: ../metadata/examples
+# skeleton:
+#   s3: /metadata/examples
+# skeleton:
+#   github:
+#     repository: https://github.com/fema-ffrd/ffrd-data-model.git
+#     branch: feature/metadata
+#     subdirectory: metadata/examples
+#     commit: 463a931aa1d82ecb5e47e9a8921cb2236aa702d6  # optional. Overrides branch
+
+# At least one solo root or group is required. Solo roots each become one Collection.
+collection_solo_roots:
+  - buildings/
+  - locations/
+  - storms/
+  - surfaces/
+
+# Groups combine two or more roots. Each group requires exactly one name or output_prefix.
+# `name`: explicit Collection ID. `output_prefix`: derives the ID from the path below out_catalog_root.
+collection_groups:
+  - name: transportation
+    roots:
+      - transportation/roads
+      - transportation/railroads
+  # - output_prefix: /catalog/basin-data/structure-inventory
+  #   roots:
+  #     - basin-data/structure-inventory/nsi/v2
+  #     - basin-data/structure-inventory/milliman/v2

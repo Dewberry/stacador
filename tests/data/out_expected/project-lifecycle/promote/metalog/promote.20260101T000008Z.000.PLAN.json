@@ -1,0 +1,233 @@
+{
+  "note": "Promotion of {project}/out_actual/build/catalog-v0.5.json into tier test is running",
+  "tmp_dir": "{project}/out_actual/promote/tmp/promote.20260101T000008Z.000",
+  "tool": {
+    "name": "cdor",
+    "package": "stacador",
+    "version": "{tool_version}"
+  },
+  "command": {
+    "tool": "promote",
+    "args": {
+      "tier": "test",
+      "collection": null,
+      "dry_run": false,
+      "allow_data_overwrite": false
+    }
+  },
+  "catalog_config": {
+    "catalog_file": "{project}/in/project-root/catalog.yaml",
+    "out_catalog_root": "{project}/out_actual/build",
+    "out_catalog_root_file": "catalog.json",
+    "out_catalog_semver_pattern": "0.x",
+    "collection_solo_roots": [
+      "{project}/in/project-root/buildings",
+      "{project}/in/project-root/locations",
+      "{project}/in/project-root/storms",
+      "{project}/in/project-root/surfaces"
+    ],
+    "collection_groups": [
+      {
+        "name": "transportation",
+        "roots": [
+          "{project}/in/project-root/transportation/roads",
+          "{project}/in/project-root/transportation/railroads"
+        ]
+      }
+    ],
+    "promotion": [
+      {
+        "title": "test",
+        "out_root": "{project}/out_actual/promote",
+        "semver_pattern": "1.x"
+      },
+      {
+        "title": "prod",
+        "out_root": "{project}/out_actual/promote-prod",
+        "semver_pattern": "2.x"
+      }
+    ]
+  },
+  "version": "1.1",
+  "summary": {
+    "version": "1.1",
+    "collections promoted": 3,
+    "collections kept from earlier runs": 4,
+    "file outcomes": {
+      "unchanged": 6,
+      "dropped": 8
+    },
+    "bytes copied": 0,
+    "missing source files": 0
+  },
+  "files": [
+    {
+      "collection": "ground-elevation",
+      "outcome": "unchanged",
+      "src_path": "{project}/in/project-root/surfaces/ground-elevation/v1/terrain-mosaic.vrt",
+      "tgt_path": "{project}/out_actual/promote/in/project-root/surfaces/ground-elevation/v1/terrain-mosaic.vrt",
+      "src_md5sum": "v9MhvgEd5qjmw6e6xHdKHQ",
+      "tgt_md5sum": "v9MhvgEd5qjmw6e6xHdKHQ",
+      "src_etag": null,
+      "tgt_etag": null,
+      "src_dt": "{src_dt}",
+      "size": 2816
+    },
+    {
+      "collection": "ground-elevation",
+      "outcome": "unchanged",
+      "src_path": "{project}/in/project-root/surfaces/ground-elevation/v1/tiles/terrain-tile_x00-y00.asc",
+      "tgt_path": "{project}/out_actual/promote/in/project-root/surfaces/ground-elevation/v1/tiles/terrain-tile_x00-y00.asc",
+      "src_md5sum": "rMptmGTc7YYu0maTklzAoA",
+      "tgt_md5sum": "rMptmGTc7YYu0maTklzAoA",
+      "src_etag": null,
+      "tgt_etag": null,
+      "src_dt": "{src_dt}",
+      "size": 30458
+    },
+    {
+      "collection": "ground-elevation",
+      "outcome": "unchanged",
+      "src_path": "{project}/in/project-root/surfaces/ground-elevation/v1/tiles/terrain-tile_x00-y01.asc",
+      "tgt_path": "{project}/out_actual/promote/in/project-root/surfaces/ground-elevation/v1/tiles/terrain-tile_x00-y01.asc",
+      "src_md5sum": "fTs7uVeEkXJ/DZ6Rnydg3w",
+      "tgt_md5sum": "fTs7uVeEkXJ/DZ6Rnydg3w",
+      "src_etag": null,
+      "tgt_etag": null,
+      "src_dt": "{src_dt}",
+      "size": 36263
+    },
+    {
+      "collection": "ground-elevation",
+      "outcome": "unchanged",
+      "src_path": "{project}/in/project-root/surfaces/ground-elevation/v1/tiles/terrain-tile_x01-y00.asc",
+      "tgt_path": "{project}/out_actual/promote/in/project-root/surfaces/ground-elevation/v1/tiles/terrain-tile_x01-y00.asc",
+      "src_md5sum": "zfNitTo4Yhyj+6V0cXQ0pQ",
+      "tgt_md5sum": "zfNitTo4Yhyj+6V0cXQ0pQ",
+      "src_etag": null,
+      "tgt_etag": null,
+      "src_dt": "{src_dt}",
+      "size": 41098
+    },
+    {
+      "collection": "ground-elevation",
+      "outcome": "unchanged",
+      "src_path": "{project}/in/project-root/surfaces/ground-elevation/v1/tiles/terrain-tile_x01-y01.asc",
+      "tgt_path": "{project}/out_actual/promote/in/project-root/surfaces/ground-elevation/v1/tiles/terrain-tile_x01-y01.asc",
+      "src_md5sum": "/kJWSL2/OkX2QUWM8q3zHg",
+      "tgt_md5sum": "/kJWSL2/OkX2QUWM8q3zHg",
+      "src_etag": null,
+      "tgt_etag": null,
+      "src_dt": "{src_dt}",
+      "size": 32827
+    },
+    {
+      "collection": "ground-elevation",
+      "outcome": "dropped",
+      "src_path": "{project}/in/project-root/surfaces/ground-elevation/v1/README.txt",
+      "tgt_path": null,
+      "src_md5sum": null,
+      "tgt_md5sum": null,
+      "src_etag": null,
+      "tgt_etag": null,
+      "src_dt": "{src_dt}",
+      "size": 201
+    },
+    {
+      "collection": "ground-elevation",
+      "outcome": "dropped",
+      "src_path": "{project}/in/project-root/surfaces/ground-elevation/v1/lifecycle-notes.txt",
+      "tgt_path": null,
+      "src_md5sum": null,
+      "tgt_md5sum": null,
+      "src_etag": null,
+      "tgt_etag": null,
+      "src_dt": "{src_dt}",
+      "size": 24
+    },
+    {
+      "collection": "ground-elevation",
+      "outcome": "dropped",
+      "src_path": "{project}/in/project-root/surfaces/ground-elevation/v1/tiles/terrain-tile_x00-y00.prj",
+      "tgt_path": null,
+      "src_md5sum": null,
+      "tgt_md5sum": null,
+      "src_etag": null,
+      "tgt_etag": null,
+      "src_dt": "{src_dt}",
+      "size": 459
+    },
+    {
+      "collection": "ground-elevation",
+      "outcome": "dropped",
+      "src_path": "{project}/in/project-root/surfaces/ground-elevation/v1/tiles/terrain-tile_x00-y01.prj",
+      "tgt_path": null,
+      "src_md5sum": null,
+      "tgt_md5sum": null,
+      "src_etag": null,
+      "tgt_etag": null,
+      "src_dt": "{src_dt}",
+      "size": 459
+    },
+    {
+      "collection": "ground-elevation",
+      "outcome": "dropped",
+      "src_path": "{project}/in/project-root/surfaces/ground-elevation/v1/tiles/terrain-tile_x01-y00.prj",
+      "tgt_path": null,
+      "src_md5sum": null,
+      "tgt_md5sum": null,
+      "src_etag": null,
+      "tgt_etag": null,
+      "src_dt": "{src_dt}",
+      "size": 459
+    },
+    {
+      "collection": "ground-elevation",
+      "outcome": "dropped",
+      "src_path": "{project}/in/project-root/surfaces/ground-elevation/v1/tiles/terrain-tile_x01-y01.prj",
+      "tgt_path": null,
+      "src_md5sum": null,
+      "tgt_md5sum": null,
+      "src_etag": null,
+      "tgt_etag": null,
+      "src_dt": "{src_dt}",
+      "size": 459
+    },
+    {
+      "collection": "land-cover",
+      "outcome": "unchanged",
+      "src_path": "{project}/in/project-root/surfaces/land-cover/v1/nlcd.asc",
+      "tgt_path": "{project}/out_actual/promote/in/project-root/surfaces/land-cover/v1/nlcd.asc",
+      "src_md5sum": "IW9tO92CDdouR1qKfanMoA",
+      "tgt_md5sum": "IW9tO92CDdouR1qKfanMoA",
+      "src_etag": null,
+      "tgt_etag": null,
+      "src_dt": "{src_dt}",
+      "size": 28157
+    },
+    {
+      "collection": "land-cover",
+      "outcome": "dropped",
+      "src_path": "{project}/in/project-root/surfaces/land-cover/v1/README.txt",
+      "tgt_path": null,
+      "src_md5sum": null,
+      "tgt_md5sum": null,
+      "src_etag": null,
+      "tgt_etag": null,
+      "src_dt": "{src_dt}",
+      "size": 119
+    },
+    {
+      "collection": "land-cover",
+      "outcome": "dropped",
+      "src_path": "{project}/in/project-root/surfaces/land-cover/v1/nlcd.prj",
+      "tgt_path": null,
+      "src_md5sum": null,
+      "tgt_md5sum": null,
+      "src_etag": null,
+      "tgt_etag": null,
+      "src_dt": "{src_dt}",
+      "size": 459
+    }
+  ]
+}

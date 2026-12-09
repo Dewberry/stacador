@@ -1,0 +1,3 @@
+path,description,role,ruleset
+nlcd.asc,Land cover raster,data,Item
+nlcd.asc,Land cover ASCII grid,data,ItemAsset

@@ -1,0 +1,46 @@
+name: Documentation
+
+on:
+  workflow_call:
+    inputs:
+      deploy:
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  ### TODO: enable CI docs build after adjusting repo settings for docs site
+  # pages: write
+  # id-token: write
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.13"
+
+      - name: Build current documentation
+        if: ${{ !inputs.deploy }}
+        run: uv run zensical build --clean
+      - name: Build versioned documentation
+        if: ${{ inputs.deploy }}
+        run: uv run python scripts/build_versioned_docs.py
+
+      - uses: actions/configure-pages@v5
+        if: ${{ inputs.deploy }}
+      - uses: actions/upload-pages-artifact@v3
+        if: ${{ inputs.deploy }}
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
+        if: ${{ inputs.deploy }}
+        id: deployment

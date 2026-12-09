@@ -1,0 +1,81 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stacador"
+version = "0.1.0"
+description = "Metadata Catalog Builder"
+readme = "docs/README.md"
+license = "MIT"
+authors = [{ name = "Max Kipp", email = "jkipp@dewberry.com" }]
+requires-python = ">=3.13"
+dependencies = [
+	"boto3>=1.35",
+	"duckdb>=1.1",
+	"geopandas>=1.0,<2",
+	"pyarrow>=18",
+	"pydantic>=2.10",
+	"pytest>=8",
+	"pystac[validation]>=1.13",
+	"PyYAML>=6",
+	"rasterio>=1.4",
+	"shapely>=2.0",
+	"stac-geoparquet>=0.8.3,<0.9",
+]
+
+[project.urls]
+Homepage = "https://github.com/Dewberry/stacador"
+Repository = "https://github.com/Dewberry/stacador"
+Issues = "https://github.com/Dewberry/stacador/issues"
+
+[project.scripts]
+cdor = "stacador.ops.cli:main"
+
+[project.optional-dependencies]
+hecstac = ["hecstac>=0.5.2,<0.6"]
+
+[dependency-groups]
+dev = [
+    "mkdocstrings-python>=2.0.11",
+    "pre-commit>=4.2",
+    "pyright>=1.1.407",
+    "pytest>=8",
+    "ruff>=0.11",
+    "zensical>=0.1.5",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+stacador = ["py.typed"]
+
+[tool.pytest.ini_options]
+addopts = "-rfEs"
+testpaths = ["tests"]
+norecursedirs = ["tests/tmp"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "D", "ANN"]
+ignore = ["D203", "D213"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.pyright]
+include = ["src/stacador", "tests", "examples"]
+exclude = ["tests/tmp"]
+pythonVersion = "3.13"
+typeCheckingMode = "basic"
+venvPath = "."
+venv = ".venv"
+
+[tool.uv.sources]
+# TODO: this commit "e1a61831d74627c3e9a25ca419adca6f63971952" had been the tip of branch `patch/remove-s3-key-deps`.
+# If you are reading this and that branch has been merged, consider switching this to a tag or a trunk branch.
+hecstac = { git = "https://github.com/fema-ffrd/hecstac", rev = "e1a61831d74627c3e9a25ca419adca6f63971952" }

@@ -1,0 +1,74 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "id": "ground-elevation_tiles_terrain-tile_x00-y00-asc_5e0f4ac618",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -76.99977168479622,
+          38.91174951712631
+        ],
+        [
+          -76.99977168479622,
+          38.929919847794
+        ],
+        [
+          -77.02348191552898,
+          38.929919847794
+        ],
+        [
+          -77.02348191552898,
+          38.91174951712631
+        ],
+        [
+          -76.99977168479622,
+          38.91174951712631
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    -77.02348191552898,
+    38.91174951712631,
+    -76.99977168479622,
+    38.929919847794
+  ],
+  "properties": {
+    "title": "Elevation tile terrain-tile_x00-y00",
+    "description": "Elevation tile terrain-tile_x00-y00",
+    "source:path": "tiles/terrain-tile_x00-y00.asc",
+    "source:role": "data",
+    "source:roles": [
+      "data"
+    ],
+    "geometry_simplified": false,
+    "geometry_bboxed": true,
+    "datetime": null
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "ground-elevation_tiles_terrain-tile_x00-y00-asc_5e0f4ac618-v2.0.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection-v2.0.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "terrain-tile_x00-y00_asc": {
+      "href": "../../../../in/project-root/surfaces/ground-elevation/v1/tiles/terrain-tile_x00-y00.asc",
+      "type": "text/plain",
+      "title": "Elevation tile terrain-tile_x00-y00 ASCII grid",
+      "description": "Elevation tile terrain-tile_x00-y00 ASCII grid",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "collection": "ground-elevation"
+}

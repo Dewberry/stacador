@@ -1,0 +1,70 @@
+{
+  "type": "Catalog",
+  "id": "catalog",
+  "stac_version": "1.1.0",
+  "description": "STAC catalog",
+  "links": [
+    {
+      "rel": "self",
+      "href": "catalog-v1.0.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "root",
+      "href": "catalog-v1.0.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "buildings/collection-v1.0.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "locations/collection-v1.0.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "storms/collection-v1.0.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "surfaces/collection-v1.0.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "ground-elevation/collection-v1.0.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "land-cover/collection-v1.0.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "transportation/collection-v1.0.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "promoted-from",
+      "href": "../../../build/catalog-v0.4.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "promotion-log",
+      "href": "../../metalog/promote.20260101T000006Z.000.COMPLETE.json",
+      "type": "application/json"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
+  ],
+  "version": "1.0",
+  "promotion:run_id": "20260101T000006Z.000",
+  "promotion:tier": "test",
+  "title": "Flood Simulation Input Data"
+}

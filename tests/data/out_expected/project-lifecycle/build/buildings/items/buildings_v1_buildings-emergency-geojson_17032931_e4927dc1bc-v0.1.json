@@ -1,0 +1,90 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "id": "buildings_v1_buildings-emergency-geojson_17032931_e4927dc1bc",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -76.9992683978207,
+          38.9197586162743
+        ],
+        [
+          -76.9994079250489,
+          38.9200237198228
+        ],
+        [
+          -76.999198655317,
+          38.9200909361132
+        ],
+        [
+          -76.9991916790005,
+          38.9200776812864
+        ],
+        [
+          -76.9990163440267,
+          38.920133995937
+        ],
+        [
+          -76.9989372788069,
+          38.9199837700858
+        ],
+        [
+          -76.9990673656399,
+          38.9199419877809
+        ],
+        [
+          -76.9990138808462,
+          38.9198403639036
+        ],
+        [
+          -76.9992683978207,
+          38.9197586162743
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    -76.9994079250489,
+    38.9197586162743,
+    -76.9989372788069,
+    38.920133995937
+  ],
+  "properties": {
+    "title": "Emergency structure 17032931: Emergency Response",
+    "description": "Emergency structure 17032931: Emergency Response",
+    "source:path": "v1/buildings-emergency.geojson/17032931",
+    "source:role": "data",
+    "source:roles": [
+      "data"
+    ],
+    "geometry_simplified": false,
+    "geometry_bboxed": false,
+    "datetime": null
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "buildings_v1_buildings-emergency-geojson_17032931_e4927dc1bc-v0.1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "collection",
+      "href": "collection-v0.1.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "buildings-emergency_geojson": {
+      "href": "../../../../in/project-root/buildings/v1/buildings-emergency.geojson",
+      "type": "application/geo+json",
+      "title": "buildings-emergency.geojson",
+      "description": "buildings-emergency.geojson",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "collection": "buildings"
+}

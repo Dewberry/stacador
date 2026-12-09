@@ -1,0 +1,53 @@
+{
+  "type": "Collection",
+  "id": "surfaces",
+  "stac_version": "1.1.0",
+  "description": "Surfaces: raster coverages representing aspects of Earth's surface",
+  "links": [
+    {
+      "rel": "self",
+      "href": "collection-v0.1.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "items/surfaces_stac-config_8ff0aaf09c-v0.1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "child",
+      "href": "../ground-elevation/collection-v0.1.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "../land-cover/collection-v0.1.json",
+      "type": "application/json"
+    }
+  ],
+  "version": "0.1",
+  "stacador:signature": "{stacador:signature}",
+  "title": "Surfaces: raster coverages representing aspects of Earth's surface",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -77.02348191552898,
+          38.908686711066046,
+          -76.97605360733033,
+          38.945030408417786
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "proprietary",
+  "assets": {}
+}

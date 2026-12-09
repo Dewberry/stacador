@@ -1,0 +1,92 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "id": "storms_calibration-24hr_tc-sandy_20121029t110000z_fed5ad8a17",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -76.83129350004299,
+          38.7450835
+        ],
+        [
+          -76.83129350004299,
+          39.0700705
+        ],
+        [
+          -77.247943500043,
+          39.0700705
+        ],
+        [
+          -77.247943500043,
+          38.7450835
+        ],
+        [
+          -76.83129350004299,
+          38.7450835
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    -77.247943500043,
+    38.7450835,
+    -76.83129350004299,
+    39.0700705
+  ],
+  "properties": {
+    "title": "Storm TC-Sandy_20121029T110000Z",
+    "description": "Storm TC-Sandy_20121029T110000Z",
+    "source:path": "calibration-24hr/TC-Sandy_20121029T110000Z",
+    "source:role": "data",
+    "source:roles": [
+      "data"
+    ],
+    "geometry_simplified": false,
+    "geometry_bboxed": true,
+    "datetime": null
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "storms_calibration-24hr_tc-sandy_20121029t110000z_fed5ad8a17-v1.0.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection-v1.0.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "tc-sandy-24hr-accumulation-inches_asc": {
+      "href": "../../../../in/project-root/storms/calibration-24hr/TC-Sandy_20121029T110000Z/TC-Sandy-24hr-accumulation-inches.asc",
+      "type": "text/plain",
+      "title": "Storm file TC-Sandy-24hr-accumulation-inches",
+      "description": "Storm file TC-Sandy-24hr-accumulation-inches",
+      "roles": [
+        "data"
+      ]
+    },
+    "tc-sandy-24hr-accumulation-inches_prj": {
+      "href": "../../../../in/project-root/storms/calibration-24hr/TC-Sandy_20121029T110000Z/TC-Sandy-24hr-accumulation-inches.prj",
+      "type": "application/octet-stream",
+      "title": "Storm file TC-Sandy-24hr-accumulation-inches",
+      "description": "Storm file TC-Sandy-24hr-accumulation-inches",
+      "roles": [
+        "data"
+      ]
+    },
+    "tc-sandy_20121029t110000z_map_depth_svg": {
+      "href": "../../../../in/project-root/storms/calibration-24hr/TC-Sandy_20121029T110000Z/TC-Sandy_20121029T110000Z_map_depth.svg",
+      "type": "image/svg+xml",
+      "title": "Storm file TC-Sandy_20121029T110000Z_map_depth",
+      "description": "Storm file TC-Sandy_20121029T110000Z_map_depth",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "collection": "storms"
+}

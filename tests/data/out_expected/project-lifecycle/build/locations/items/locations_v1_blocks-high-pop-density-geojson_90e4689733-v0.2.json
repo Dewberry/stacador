@@ -1,0 +1,187 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "id": "locations_v1_blocks-high-pop-density-geojson_90e4689733",
+  "geometry": {
+    "type": "GeometryCollection",
+    "geometries": [
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.0026539999045,
+              38.92667799979263
+            ],
+            [
+              -77.0026539999045,
+              38.93143199971994
+            ],
+            [
+              -77.00895599962622,
+              38.93143199971994
+            ],
+            [
+              -77.00895599962622,
+              38.92667799979263
+            ],
+            [
+              -77.0026539999045,
+              38.92667799979263
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.99617599955738,
+              38.925584999921114
+            ],
+            [
+              -76.99617599955738,
+              38.932505000347064
+            ],
+            [
+              -77.00057099989841,
+              38.932505000347064
+            ],
+            [
+              -77.00057099989841,
+              38.925584999921114
+            ],
+            [
+              -76.99617599955738,
+              38.925584999921114
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.00202799991563,
+              38.918090999714146
+            ],
+            [
+              -77.00202799991563,
+              38.921308999750224
+            ],
+            [
+              -77.0069479999632,
+              38.921308999750224
+            ],
+            [
+              -77.0069479999632,
+              38.918090999714146
+            ],
+            [
+              -77.00202799991563,
+              38.918090999714146
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.99448400026188,
+              38.919761000266924
+            ],
+            [
+              -76.99448400026188,
+              38.92558199973336
+            ],
+            [
+              -77.00057099989841,
+              38.92558199973336
+            ],
+            [
+              -77.00057099989841,
+              38.919761000266924
+            ],
+            [
+              -76.99448400026188,
+              38.919761000266924
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.9953599995977,
+              38.93121500020257
+            ],
+            [
+              -76.9953599995977,
+              38.94074499993158
+            ],
+            [
+              -77.00298299979248,
+              38.94074499993158
+            ],
+            [
+              -77.00298299979248,
+              38.93121500020257
+            ],
+            [
+              -76.9953599995977,
+              38.93121500020257
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "bbox": [
+    -77.00895599962622,
+    38.918090999714146,
+    -76.99448400026188,
+    38.94074499993158
+  ],
+  "properties": {
+    "title": "High population density census blocks",
+    "description": "High population density census blocks",
+    "source:path": "v1/blocks-high-pop-density.geojson",
+    "source:role": "data",
+    "source:roles": [
+      "data"
+    ],
+    "geometry_simplified": false,
+    "geometry_bboxed": true,
+    "datetime": null
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "locations_v1_blocks-high-pop-density-geojson_90e4689733-v0.2.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "collection",
+      "href": "collection-v0.2.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "blocks-high-pop-density_geojson": {
+      "href": "../../../../in/project-root/locations/v1/blocks-high-pop-density.geojson",
+      "type": "application/geo+json",
+      "title": "High population density census blocks GeoJSON",
+      "description": "High population density census blocks GeoJSON",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "collection": "locations"
+}

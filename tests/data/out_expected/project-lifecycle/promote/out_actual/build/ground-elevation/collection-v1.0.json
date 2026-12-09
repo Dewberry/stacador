@@ -1,0 +1,87 @@
+{
+  "type": "Collection",
+  "id": "ground-elevation",
+  "stac_version": "1.1.0",
+  "description": "Ground Elevation: raster tiles and virtual mosaic",
+  "links": [
+    {
+      "rel": "self",
+      "href": "collection-v1.0.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "promoted-from",
+      "href": "../../../../build/ground-elevation/collection-v0.1.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "items/ground-elevation_warnings_227690d7c3-v1.0.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "items/ground-elevation_tiles_terrain-tile_x00-y00-asc_5e0f4ac618-v1.0.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "items/ground-elevation_tiles_terrain-tile_x00-y01-asc_fa1cea99c9-v1.0.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "items/ground-elevation_tiles_terrain-tile_x01-y00-asc_483aa741fe-v1.0.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "items/ground-elevation_tiles_terrain-tile_x01-y01-asc_0568f60045-v1.0.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "items/ground-elevation_dropped-assets_6249fb1423-v1.0.json",
+      "type": "application/geo+json"
+    }
+  ],
+  "version": "1.0",
+  "stacador:signature": "{stacador:signature}",
+  "promotion:run_id": "20260101T000006Z.000",
+  "promotion:source_roots": [
+    "in/project-root/surfaces/ground-elevation/v1/"
+  ],
+  "title": "Ground Elevation: raster tiles and virtual mosaic",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -77.02348191552898,
+          38.908686711066046,
+          -76.97605360733033,
+          38.945030408417786
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "proprietary",
+  "assets": {
+    "terrain-mosaic_vrt": {
+      "href": "../../../in/project-root/surfaces/ground-elevation/v1/terrain-mosaic.vrt",
+      "type": "application/octet-stream",
+      "title": "Terrain mosaic",
+      "description": "Terrain mosaic",
+      "roles": [
+        "metadata"
+      ]
+    }
+  }
+}

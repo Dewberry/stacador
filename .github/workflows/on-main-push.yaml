@@ -1,0 +1,37 @@
+name: main
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    uses: ./.github/workflows/_test.yaml
+
+  docs-check:
+    needs: test
+    uses: ./.github/workflows/_docs.yaml
+    with:
+      deploy: false
+
+  release:
+    needs: test
+    if: needs.test.outputs.tag_exists == 'false'
+    permissions:
+      contents: write
+    uses: ./.github/workflows/_release.yaml
+    with:
+      version: ${{ needs.test.outputs.version }}
+
+  ### TODO: enable CI docs build after adjusting repo settings for docs site
+  # docs:
+  #   needs: [test, docs-check, release]
+  #   if: ${{ !cancelled() && needs.test.result == 'success' && needs.docs-check.result == 'success' && (needs.release.result == 'success' || needs.release.result == 'skipped') }}
+  #   permissions:
+  #     contents: read
+  #     pages: write
+  #     id-token: write
+  #   uses: ./.github/workflows/_docs.yaml

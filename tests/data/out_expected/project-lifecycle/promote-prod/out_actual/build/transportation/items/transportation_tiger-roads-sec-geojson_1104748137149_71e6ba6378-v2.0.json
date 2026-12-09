@@ -1,0 +1,128 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "id": "transportation_tiger-roads-sec-geojson_1104748137149_71e6ba6378",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -77.00525637480324,
+        38.9181183484791
+      ],
+      [
+        -77.0051100001795,
+        38.91816800004356
+      ],
+      [
+        -77.00483200034515,
+        38.91826500011265
+      ],
+      [
+        -77.00351300042021,
+        38.91872600024254
+      ],
+      [
+        -77.00203100028865,
+        38.919243999771545
+      ],
+      [
+        -77.00056900024859,
+        38.919761000266924
+      ],
+      [
+        -76.99952399996005,
+        38.920094000134
+      ],
+      [
+        -76.99638399996984,
+        38.921257000332005
+      ],
+      [
+        -76.99619300017415,
+        38.921327999985145
+      ],
+      [
+        -76.99603300034057,
+        38.92138299971678
+      ],
+      [
+        -76.99596499967019,
+        38.92140599971899
+      ],
+      [
+        -76.99591500033979,
+        38.92142299968548
+      ],
+      [
+        -76.99487199970108,
+        38.921739999670585
+      ],
+      [
+        -76.99388599986207,
+        38.92204599979879
+      ],
+      [
+        -76.9924170001493,
+        38.92248500028617
+      ],
+      [
+        -76.99019500022605,
+        38.92312300022296
+      ],
+      [
+        -76.98993599975995,
+        38.923204999765865
+      ],
+      [
+        -76.98800099989187,
+        38.92386600012052
+      ],
+      [
+        -76.98660673340427,
+        38.92430199248202
+      ]
+    ]
+  },
+  "bbox": [
+    -77.00525637480324,
+    38.9181183484791,
+    -76.98660673340427,
+    38.92430199248202
+  ],
+  "properties": {
+    "title": "Secondary road 1104748137149: US Hwy 1",
+    "description": "Secondary road 1104748137149: US Hwy 1",
+    "source:path": "tiger-roads-sec.geojson/1104748137149",
+    "source:role": "data",
+    "source:roles": [
+      "data"
+    ],
+    "geometry_simplified": false,
+    "geometry_bboxed": false,
+    "datetime": null
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "transportation_tiger-roads-sec-geojson_1104748137149_71e6ba6378-v2.0.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection-v2.0.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "tiger-roads-sec_geojson": {
+      "href": "../../../../in/project-root/transportation/roads/tiger-roads-sec.geojson",
+      "type": "application/geo+json",
+      "title": "tiger-roads-sec.geojson",
+      "description": "tiger-roads-sec.geojson",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "collection": "transportation"
+}

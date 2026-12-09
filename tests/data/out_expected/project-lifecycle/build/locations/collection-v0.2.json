@@ -1,0 +1,66 @@
+{
+  "type": "Collection",
+  "id": "locations",
+  "stac_version": "1.1.0",
+  "description": "Locations: Project area and areas of high population density",
+  "links": [
+    {
+      "rel": "self",
+      "href": "collection-v0.2.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "items/locations_stac-config_8ff0aaf09c-v0.2.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "items/locations_warnings_227690d7c3-v0.2.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "items/locations_v1_project-area-geojson_9f926d8c3b-v0.2.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "items/locations_v1_blocks-high-pop-density-geojson_90e4689733-v0.2.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "predecessor-version",
+      "href": "collection-v0.1.json",
+      "type": "application/json"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
+  ],
+  "version": "0.2",
+  "stacador:signature": "{stacador:signature}",
+  "title": "Locations: Project area and areas of high population density",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -77.01009579553345,
+          38.91298387391412,
+          -76.98649846337462,
+          38.942327358686136
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "proprietary",
+  "assets": {}
+}

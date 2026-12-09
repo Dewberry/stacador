@@ -1,0 +1,61 @@
+{
+  "type": "Collection",
+  "id": "land-cover",
+  "stac_version": "1.1.0",
+  "description": "Land Cover: USGS' NLCD",
+  "links": [
+    {
+      "rel": "self",
+      "href": "collection-v0.2.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "items/land-cover_stac-config_8ff0aaf09c-v0.2.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "items/land-cover_warnings_227690d7c3-v0.2.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "items/land-cover_nlcd-asc_a2458aaf52-v0.2.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "predecessor-version",
+      "href": "collection-v0.1.json",
+      "type": "application/json"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
+  ],
+  "version": "0.2",
+  "stacador:signature": "{stacador:signature}",
+  "title": "Land Cover: USGS' NLCD",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -77.02348191552898,
+          38.908686711066046,
+          -76.97605360733033,
+          38.945030408417786
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "proprietary",
+  "assets": {}
+}

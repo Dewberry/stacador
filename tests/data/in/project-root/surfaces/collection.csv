@@ -1,0 +1,3 @@
+path,description,role,ruleset
+ground-elevation/v1/collection.csv,"Collection: Ground Elevation",collection,ChildCollection
+land-cover/v1/collection.csv,"Collection: Land Cover",collection,ChildCollection

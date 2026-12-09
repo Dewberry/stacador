@@ -1,0 +1,23 @@
+# Collection metadata
+# Use `description` for the Collection summary. A matching skeleton description can supply it.
+# Use `out_prefix` to place output at a custom path below `out_catalog_root`.
+# Use `asset_key_rules` to remove unwanted path fragments from generated asset keys.
+# Use `collection_overrides` to set `decision_status` globally or for one Collection ID.
+
+# Item geometry
+# Use `item_geometry` to attach outside geometry or reshape geometry from ItemsFromRecords.
+# Match `source` and `item_path` with case-sensitive, collection-relative POSIX globs.
+# Use brace tokens in `item_path` to connect geometry files to generated Item paths.
+# Source modes preserve shapes (`features`), merge their extent (`bbox`), or box each feature (`bbox_each_feature`).
+# Record modes preserve shapes (`features`), box them (`bbox`), make points (`centroid`), or drop geometry (`ignore`).
+# Use `layer` to select a vector layer and `where` to filter features with SQL.
+# Use `x_col`, `y_col`, and `crs` together to create points from CSV rows.
+# Use `simplification` when geometry must meet vertex or byte limits.
+# Use `repair_invalid` for bad source geometry and `no_warn_no_matching_item` to silence unmatched-item warnings.
+
+description: "Ground Elevation: raster tiles and virtual mosaic"
+item_geometry:
+  # Match each raster tile to an Item and use its footprint as the box.
+  - source: tiles/*.asc
+    item_path: '{source}'
+    mode: bbox

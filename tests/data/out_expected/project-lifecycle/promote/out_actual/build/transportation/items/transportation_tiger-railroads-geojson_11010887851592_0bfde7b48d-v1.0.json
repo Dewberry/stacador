@@ -1,0 +1,92 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "id": "transportation_tiger-railroads-geojson_11010887851592_0bfde7b48d",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -76.99455654885429,
+        38.93381504711774
+      ],
+      [
+        -76.99442900001029,
+        38.933362000128014
+      ],
+      [
+        -76.9943110000095,
+        38.9328600003165
+      ],
+      [
+        -76.9942049997043,
+        38.93238099968505
+      ],
+      [
+        -76.99405400009154,
+        38.93139799968805
+      ],
+      [
+        -76.993922999672,
+        38.93001499972493
+      ],
+      [
+        -76.9938730003416,
+        38.929484999776626
+      ],
+      [
+        -76.99389799955763,
+        38.92904599997617
+      ],
+      [
+        -76.9939650004031,
+        38.92849900011135
+      ],
+      [
+        -76.99412100003872,
+        38.92744100022875
+      ]
+    ]
+  },
+  "bbox": [
+    -76.99455654885429,
+    38.92744100022875,
+    -76.9938730003416,
+    38.93381504711774
+  ],
+  "properties": {
+    "title": "11010887851592",
+    "description": "11010887851592",
+    "source:path": "tiger-railroads.geojson/11010887851592",
+    "source:role": "data",
+    "source:roles": [
+      "data"
+    ],
+    "geometry_simplified": false,
+    "geometry_bboxed": false,
+    "datetime": null
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "transportation_tiger-railroads-geojson_11010887851592_0bfde7b48d-v1.0.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection-v1.0.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "tiger-railroads_geojson": {
+      "href": "../../../../in/project-root/transportation/railroads/tiger-railroads.geojson",
+      "type": "application/geo+json",
+      "title": "tiger-railroads.geojson",
+      "description": "tiger-railroads.geojson",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "collection": "transportation"
+}

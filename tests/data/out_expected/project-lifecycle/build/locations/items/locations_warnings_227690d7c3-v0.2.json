@@ -1,0 +1,50 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "id": "locations_warnings_227690d7c3",
+  "geometry": null,
+  "properties": {
+    "title": "Warnings",
+    "description": "Warnings",
+    "source:path": "warnings",
+    "source:role": "metadata",
+    "source:roles": [
+      "metadata"
+    ],
+    "geometry_simplified": false,
+    "geometry_bboxed": false,
+    "warning-counts": {
+      "gis-datasets-unreadable": 0,
+      "gis-layers-unreadable": 0,
+      "nested-archives": 0,
+      "untracked-assets": 3,
+      "broken-hrefs": 0,
+      "geometry-features-repaired": 0
+    },
+    "datetime": null
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "locations_warnings_227690d7c3-v0.2.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "collection",
+      "href": "collection-v0.2.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "untracked-assets.csv": {
+      "href": "locations_warnings_227690d7c3-v0.2.untracked-assets.csv",
+      "type": "text/csv",
+      "title": "Untracked assets",
+      "description": "Files not matched by collection.csv",
+      "roles": [
+        "metadata"
+      ]
+    }
+  },
+  "collection": "locations"
+}

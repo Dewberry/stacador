@@ -1,0 +1,47 @@
+name: Build and Test
+
+on:
+  workflow_call:
+    outputs:
+      version:
+        value: ${{ jobs.version.outputs.version }}
+      tag_exists:
+        value: ${{ jobs.version.outputs.tag_exists }}
+
+permissions:
+  contents: read
+
+jobs:
+  version:
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.check.outputs.version }}
+      tag_exists: ${{ steps.check.outputs.tag_exists }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Check version against tags
+        id: check
+        run: python scripts/check_release_version.py
+
+  build-test:
+    needs: version
+    if: ${{ always() && !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: '3.13'
+      - name: Install development dependencies
+        run: uv sync --group dev
+      - name: Build package
+        run: uv build
+      - name: Run tests
+        run: uv run pytest -q
+      - name: Build example STAC collection
+        run: uv run cdor build tests/data/in/project-root/catalog.yaml --collection locations/ --format json

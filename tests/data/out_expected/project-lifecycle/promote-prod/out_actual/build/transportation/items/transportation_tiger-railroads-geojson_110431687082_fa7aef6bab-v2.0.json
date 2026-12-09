@@ -1,0 +1,120 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "id": "transportation_tiger-railroads-geojson_110431687082_fa7aef6bab",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -76.99725000015825,
+        38.91825300021937
+      ],
+      [
+        -76.99737800020478,
+        38.91782099991413
+      ],
+      [
+        -76.99746100004545,
+        38.91749999988682
+      ],
+      [
+        -76.99755300010696,
+        38.91709600010544
+      ],
+      [
+        -76.99758900009196,
+        38.91676499982296
+      ],
+      [
+        -76.99755300010696,
+        38.91641600013783
+      ],
+      [
+        -76.99744199977889,
+        38.91599300021532
+      ],
+      [
+        -76.9973599997631,
+        38.91577299969849
+      ],
+      [
+        -76.9972679997016,
+        38.915576999896274
+      ],
+      [
+        -76.99706600003523,
+        38.91528200001866
+      ],
+      [
+        -76.99688199991223,
+        38.91502399975782
+      ],
+      [
+        -76.99661599977344,
+        38.91476700017208
+      ],
+      [
+        -76.9963589998555,
+        38.91455599991436
+      ],
+      [
+        -76.9960280003177,
+        38.91433500031343
+      ],
+      [
+        -76.99570600010242,
+        38.91415200014837
+      ],
+      [
+        -76.99530199987139,
+        38.913976999923435
+      ],
+      [
+        -76.99527980076425,
+        38.91397005326519
+      ]
+    ]
+  },
+  "bbox": [
+    -76.99758900009196,
+    38.91397005326519,
+    -76.99527980076425,
+    38.91825300021937
+  ],
+  "properties": {
+    "title": "Railroad 110431687082: Csx Transportation",
+    "description": "Railroad 110431687082: Csx Transportation",
+    "source:path": "tiger-railroads.geojson/110431687082",
+    "source:role": "data",
+    "source:roles": [
+      "data"
+    ],
+    "geometry_simplified": false,
+    "geometry_bboxed": false,
+    "datetime": null
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "transportation_tiger-railroads-geojson_110431687082_fa7aef6bab-v2.0.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection-v2.0.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "tiger-railroads_geojson": {
+      "href": "../../../../in/project-root/transportation/railroads/tiger-railroads.geojson",
+      "type": "application/geo+json",
+      "title": "tiger-railroads.geojson",
+      "description": "tiger-railroads.geojson",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "collection": "transportation"
+}

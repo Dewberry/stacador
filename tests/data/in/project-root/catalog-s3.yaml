@@ -1,0 +1,41 @@
+# catalog-s3.yaml: the example project with everything in S3, for trying the test data on a real bucket.
+#
+# Before running it, replace every <...> placeholder below with a real value. If a placeholder is not replaced, the script will intentionally crash.
+#
+# Placeholders to replace:
+#   <s3-bucket>   an S3 bucket you may write to, such as my-test-bucket
+#   <s3-prefix>   a folder in that bucket for this experiment, such as stacador-trial (no slashes at the ends)
+#
+# Upload the example inputs first, for example: aws s3 sync tests/data/in/project-root s3://<s3-bucket>/<s3-prefix>/dev/inputs/
+# Then run: cdor build catalog-s3.yaml --format json
+
+# Output of the build: the initial 0.x, aka dev, catalog. Promotion then goes dev -> test (1.x) -> prod (2.x).
+out_catalog_root: s3://<s3-bucket>/<s3-prefix>/dev/output/
+out_catalog_root_file: catalog.json
+out_catalog_semver_pattern: 0.x
+out_stac_version: 1.1.0
+out_catalog_descriptors:
+  id: catalog
+  title: Flood Simulation Input Data
+  description: STAC catalog
+
+# Promotion mirrors the paths below the bucket root, so inputs, output, and tiers must share the bucket.
+promotion:
+  - title: test
+    out_root: s3://<s3-bucket>/<s3-prefix>/test/
+    semver_pattern: 1.x
+  - title: prod
+    out_root: s3://<s3-bucket>/<s3-prefix>/prod/
+    semver_pattern: 2.x
+
+collection_solo_roots:
+  - s3://<s3-bucket>/<s3-prefix>/dev/inputs/buildings/
+  - s3://<s3-bucket>/<s3-prefix>/dev/inputs/locations/
+  - s3://<s3-bucket>/<s3-prefix>/dev/inputs/storms/
+  - s3://<s3-bucket>/<s3-prefix>/dev/inputs/surfaces/
+
+collection_groups:
+  - name: transportation
+    roots:
+      - s3://<s3-bucket>/<s3-prefix>/dev/inputs/transportation/roads
+      - s3://<s3-bucket>/<s3-prefix>/dev/inputs/transportation/railroads

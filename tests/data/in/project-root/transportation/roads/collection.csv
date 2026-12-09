@@ -1,0 +1,3 @@
+path,description,role,ruleset
+tiger-roads-prim.geojson,Primary road {OID}: {NAME},data,ItemsFromRecords
+tiger-roads-sec.geojson,Secondary road {OID}: {NAME},data,ItemsFromRecords
