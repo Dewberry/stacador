@@ -55,10 +55,13 @@ To export fresh SVGs after editing `docs/diagrams/stacador.drawio`:
 ./scripts/export-diagrams.sh
 ```
 
-To build and serve the versioned docs locally:
+To build and serve docs site locally:
 
 ```shell
+# Versioned docs (may not see uncommitted edits)
 uv run python scripts/build_versioned_docs.py && python3 -m http.server --directory site 8002
+# Current docs blind to version (will see uncommitted edits)
+uv run zensical serve -a localhost:8002
 ```
 
 When the repository has no release tags, the current working tree is shown using the current branch name.

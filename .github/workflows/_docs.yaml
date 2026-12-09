@@ -10,9 +10,8 @@ on:
 
 permissions:
   contents: read
-  ### TODO: enable CI docs build after adjusting repo settings for docs site
-  # pages: write
-  # id-token: write
+  pages: write
+  id-token: write
 
 jobs:
   deploy:
