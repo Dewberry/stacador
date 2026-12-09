@@ -11,9 +11,7 @@ Project team members produce configuration files. Domain experts and system admi
 > [!WARNING]
 > `stacador` (`cdor`) is pre-alpha and the API is subject to breaking changes.
 
-> [!NOTE]
-> A docs site will be up soon. For now, view the docs locally with:
-> `uv run python scripts/build_versioned_docs.py && python3 -m http.server --directory site 8002`
+[Documentation Site](https://dewberry.github.io/stacador/)
 
 ### Install
 
