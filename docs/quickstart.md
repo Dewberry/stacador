@@ -9,10 +9,10 @@ Open `tests/stacador_tests.qgs` in QGIS to review the test input datasets.
 ### 1.1 Standard Install
 
 ```shell
-# Vanilla, tag v0.1.0
-uv tool install --upgrade "git+https://github.com/Dewberry/stacador.git@v0.1.0"
+# Vanilla, tag v0.1.1
+uv tool install --upgrade "git+https://github.com/Dewberry/stacador.git@v0.1.1"
 # With hecstac
-uv tool install --upgrade "stacador[hecstac] @ git+https://github.com/Dewberry/stacador.git@v0.1.0"
+uv tool install --upgrade "stacador[hecstac] @ git+https://github.com/Dewberry/stacador.git@v0.1.1"
 # See help menu and run tests
 cdor --help
 cdor test
