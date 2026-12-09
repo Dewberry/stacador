@@ -1,5 +1,6 @@
 """The `cdor test` subcommand."""
 
+import os
 import shutil
 from importlib.resources import files
 from pathlib import Path
@@ -35,7 +36,12 @@ class TestCommand:
             explicit_targets = any(argument.partition("::")[0].startswith("tests/") for argument in pytest_args)
             pytest_args = [self._bundle_path(argument, suite) for argument in pytest_args]
             targets = [] if explicit_targets else [str(suite / "tests")]
-            return pytest.main(["--rootdir", str(suite), "-rfEs", *targets, *pytest_args])
+            previous = Path.cwd()
+            try:
+                os.chdir(suite)
+                return pytest.main(["--rootdir", str(suite), "-rfEs", *targets, *pytest_args])
+            finally:
+                os.chdir(previous)
 
     @staticmethod
     def _copy_checkout(suite: Path) -> None:

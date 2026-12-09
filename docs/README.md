@@ -20,10 +20,10 @@ Project team members produce configuration files. Domain experts and system admi
 Linux and Python 3.13+ are required. `uv` is recommended for installation:
 
 ```shell
-# Vanilla, tag v0.1.0
-uv tool install --upgrade "git+https://github.com/Dewberry/stacador.git@v0.1.0"
+# Vanilla, tag v0.1.1
+uv tool install --upgrade "git+https://github.com/Dewberry/stacador.git@v0.1.1"
 # With hecstac
-uv tool install --upgrade "stacador[hecstac] @ git+https://github.com/Dewberry/stacador.git@v0.1.0"
+uv tool install --upgrade "stacador[hecstac] @ git+https://github.com/Dewberry/stacador.git@v0.1.1"
 # See help menu and run tests
 cdor --help
 cdor test

@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "stacador"
-version = "0.1.0"
-description = "Metadata Catalog Builder"
+version = "0.1.1"
+description = "Metadata catalog builder"
 readme = "docs/README.md"
 license = "MIT"
 authors = [{ name = "Max Kipp", email = "jkipp@dewberry.com" }]
