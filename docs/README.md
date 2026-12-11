@@ -48,3 +48,7 @@ Open `tests/stacador_tests.qgs` in QGIS to review the test input datasets.
 ### Legal
 
 [MIT license](https://github.com/Dewberry/stacador/blob/main/LICENSE). Copyright (c) 2026 Dewberry Engineers Inc.
+
+### Acknowledgements
+
+Design and architecture from technical discussions and prototyping iterations among Max Kipp (Dewberry), Seth Lawler (Dewberry), and Garth Egbert (Stantec).
