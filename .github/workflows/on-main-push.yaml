@@ -23,14 +23,6 @@ jobs:
     permissions:
       contents: write
     uses: ./.github/workflows/_release.yaml
+    secrets: inherit
     with:
       version: ${{ needs.test.outputs.version }}
-
-  docs:
-    needs: [test, docs-check, release]
-    if: ${{ !cancelled() && needs.test.result == 'success' && needs.docs-check.result == 'success' && (needs.release.result == 'success' || needs.release.result == 'skipped') }}
-    permissions:
-      contents: read
-      pages: write
-      id-token: write
-    uses: ./.github/workflows/_docs.yaml

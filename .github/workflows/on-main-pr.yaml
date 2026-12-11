@@ -27,3 +27,9 @@ jobs:
   test:
     needs: branch-name
     uses: ./.github/workflows/_test.yaml
+
+  docs-check:
+    needs: test
+    uses: ./.github/workflows/_docs.yaml
+    with:
+      deploy: false

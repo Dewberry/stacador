@@ -11,8 +11,17 @@ jobs:
   release:
     runs-on: ubuntu-latest
     steps:
+      - name: Create GitHub App token
+        id: app-token
+        uses: actions/create-github-app-token@v3
+        with:
+          client-id: ${{ secrets.STACADOR_RELEASE_APP_CLIENT_ID }}
+          private-key: ${{ secrets.STACADOR_RELEASE_APP_PRIVATE_KEY }}
+          owner: Dewberry
+          repositories: stacador
+
       - name: gh release create
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
           VERSION: ${{ inputs.version }}
         run: gh release create "v$VERSION" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --generate-notes
