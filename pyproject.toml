@@ -8,7 +8,15 @@ version = "0.1.3"
 description = "Metadata catalog builder"
 readme = "docs/README.md"
 license = "MIT"
+license-files = ["LICENSE"]
 authors = [{ name = "Max Kipp", email = "jkipp@dewberry.com" }]
+keywords = ["metadata", "stac", "catalog", "geospatial", "spatial", "temporal", "GIS", "flood"]
+classifiers = [
+	"Development Status :: 3 - Alpha",
+	"Programming Language :: Python :: 3",
+	"Programming Language :: Python :: 3.13",
+	"Topic :: Scientific/Engineering :: GIS",
+]
 requires-python = ">=3.13"
 dependencies = [
 	"boto3>=1.35",
@@ -26,8 +34,10 @@ dependencies = [
 
 [project.urls]
 Homepage = "https://github.com/Dewberry/stacador"
+Documentation = "https://dewberry.github.io/stacador/"
 Repository = "https://github.com/Dewberry/stacador"
 Issues = "https://github.com/Dewberry/stacador/issues"
+Changelog = "https://github.com/Dewberry/stacador/releases"
 
 [project.scripts]
 cdor = "stacador.ops.cli:main"

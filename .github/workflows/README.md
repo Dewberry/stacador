@@ -4,6 +4,7 @@
 
 1. Run Version Check (see below).
 2. Run a build-and-test sequence.
+3. Build the current docs without deploying them.
 
 ## Push to `main`
 
@@ -11,7 +12,7 @@
 2. Run a build-and-test sequence.
 3. Build the current docs without deploying them.
 4. If the version has no tag, create the tag and release. A docs failure stops before this step.
-5. Deploy the new docs.
+5. The new tag triggers the `on-tag` workflow, which deploys the docs.
 
 ## Version Check
 
@@ -22,8 +23,10 @@
 
 ## Docs
 
-A manually pushed `vX.Y.Z` tag also rebuilds the docs. The main-push workflow deploys directly because tags created by `GITHUB_TOKEN` do not reliably trigger another workflow.
+Pushing a `v*` tag rebuilds and republishes the docs, but it does not validate semver formatting or create a release. Releases are created by the `on-main-push` workflow (for package versions that do not already have a tag), or manually in the GitHub UI for an existing tag.
 
-Protect `v*` tags with a GitHub tag ruleset that restricts creation, updates, and deletion to the release automation. Enable immutable releases where available. Write access still permits maintainers to create releases, so restrict release permissions separately.
+## Admin recovery
 
-Configure Pages to use **GitHub Actions** as its source.
+If tag creation fails after a version bump, an admin can push the required `vX.Y.Z` tag, then create the GitHub Release manually from that tag.
+
+If docs fail after a tag or release is created, an admin can rerun the failed docs job or workflow from the Actions UI. This does not require a new tag or code push.
